@@ -1,0 +1,17 @@
+{
+  "name": "telegram-scheduler-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute scheduler-db --remote --file=./schema.sql",
+    "db:migrate": "wrangler d1 execute scheduler-db --remote --file=./migrations/0001_monthly_yearly_and_api.sql",
+    "db:migrate:local": "wrangler d1 execute scheduler-db --local --file=./migrations/0001_monthly_yearly_and_api.sql",
+    "test": "node --no-warnings --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}

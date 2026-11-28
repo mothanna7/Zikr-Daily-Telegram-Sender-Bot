@@ -1,0 +1,12 @@
+name = "telegram-scheduler-bot"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+# تشغيل الجدولة كل دقيقة (مجاني)
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "scheduler-db"
+database_id = "33141628-47f9-4057-993f-bcfb1ca7d9f7"
